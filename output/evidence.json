@@ -1,0 +1,2742 @@
+{
+  "property_metadata": {
+    "customer_name": null,
+    "address": null,
+    "property_type": null,
+    "floors": "11",
+    "property_age_years": "Floors: 11",
+    "inspection_date_time": "27.09.2022 14:28 IST",
+    "inspected_by": "Krushna & Mahesh",
+    "previous_structural_audit_done": "No",
+    "previous_repair_work_done": "No",
+    "impacted_areas": [
+      "Hall",
+      "Bedroom",
+      "Kitchen",
+      "Master Bedroom",
+      "Parking Area",
+      "Common bathroom"
+    ]
+  },
+  "inspection_observations": [
+    {
+      "id": "inspection-neg-1",
+      "area": "Hall",
+      "side": "negative",
+      "issue_type": "dampness",
+      "description": "Hall Skirting level Dampness",
+      "source_file": "Sample Report.pdf",
+      "source_pages": [
+        3
+      ],
+      "evidence_image_ids": [
+        "inspection-img-11-1",
+        "inspection-img-11-2",
+        "inspection-img-11-3",
+        "inspection-img-11-4",
+        "inspection-img-11-5",
+        "inspection-img-11-6",
+        "inspection-img-11-7"
+      ],
+      "thermal_readings": null,
+      "confidence": 0.9,
+      "probable_cause_hint": "Likely related to moisture ingress.",
+      "supporting_refs": [
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            3
+          ],
+          "text_excerpt": "Hall Skirting level Dampness"
+        }
+      ]
+    },
+    {
+      "id": "inspection-pos-1",
+      "area": "Common Bathroom",
+      "side": "positive",
+      "issue_type": "hollowness",
+      "description": "Common Bathroom tile hollowness Common Bathroom tile hollowness and plumbing issue",
+      "source_file": "Sample Report.pdf",
+      "source_pages": [
+        3,
+        4,
+        6
+      ],
+      "evidence_image_ids": [
+        "inspection-img-12-2",
+        "inspection-img-12-3",
+        "inspection-img-12-4",
+        "inspection-img-12-5",
+        "inspection-img-13-3",
+        "inspection-img-13-4",
+        "inspection-img-13-8",
+        "inspection-img-14-2",
+        "inspection-img-14-3"
+      ],
+      "thermal_readings": null,
+      "confidence": 0.88,
+      "probable_cause_hint": "Likely related to open tile joints or waterproofing weakness.",
+      "supporting_refs": [
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            3
+          ],
+          "text_excerpt": "Common Bathroom tile hollowness"
+        },
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            4
+          ],
+          "text_excerpt": "Common Bathroom tile hollowness"
+        },
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            6
+          ],
+          "text_excerpt": "Common Bathroom tile hollowness and plumbing issue"
+        }
+      ]
+    },
+    {
+      "id": "inspection-neg-2",
+      "area": "Bedroom",
+      "side": "negative",
+      "issue_type": "dampness",
+      "description": "Bedroom Skirting level Dampness Master bedroom Skirting level Dampness",
+      "source_file": "Sample Report.pdf",
+      "source_pages": [
+        4,
+        5
+      ],
+      "evidence_image_ids": [
+        "inspection-img-14-4",
+        "inspection-img-14-5",
+        "inspection-img-15-2",
+        "inspection-img-15-3",
+        "inspection-img-15-6",
+        "inspection-img-15-7"
+      ],
+      "thermal_readings": null,
+      "confidence": 0.9,
+      "probable_cause_hint": "Likely related to moisture ingress.",
+      "supporting_refs": [
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            4
+          ],
+          "text_excerpt": "Bedroom Skirting level Dampness"
+        },
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            5
+          ],
+          "text_excerpt": "Master bedroom Skirting level Dampness"
+        }
+      ]
+    },
+    {
+      "id": "inspection-pos-3",
+      "area": "Bathroom",
+      "side": "positive",
+      "issue_type": "hollowness",
+      "description": "MB Bathroom tile hollowness",
+      "source_file": "Sample Report.pdf",
+      "source_pages": [
+        5
+      ],
+      "evidence_image_ids": [
+        "inspection-img-18-3",
+        "inspection-img-19-3",
+        "inspection-img-19-5",
+        "inspection-img-19-6",
+        "inspection-img-19-7"
+      ],
+      "thermal_readings": null,
+      "confidence": 0.88,
+      "probable_cause_hint": "Likely related to open tile joints or waterproofing weakness.",
+      "supporting_refs": [
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            5
+          ],
+          "text_excerpt": "MB Bathroom tile hollowness"
+        }
+      ]
+    },
+    {
+      "id": "inspection-neg-4",
+      "area": "Kitchen",
+      "side": "negative",
+      "issue_type": "dampness",
+      "description": "Kitchen Skirting level Dampness",
+      "source_file": "Sample Report.pdf",
+      "source_pages": [
+        6
+      ],
+      "evidence_image_ids": [
+        "inspection-img-20-2",
+        "inspection-img-20-3"
+      ],
+      "thermal_readings": null,
+      "confidence": 0.9,
+      "probable_cause_hint": "Likely related to moisture ingress.",
+      "supporting_refs": [
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            6
+          ],
+          "text_excerpt": "Kitchen Skirting level Dampness"
+        }
+      ]
+    },
+    {
+      "id": "inspection-pos-4",
+      "area": "Bedroom",
+      "side": "positive",
+      "issue_type": "observation",
+      "description": "Master bedroom bathroom Master bedroom wall damness",
+      "source_file": "Sample Report.pdf",
+      "source_pages": [
+        6
+      ],
+      "evidence_image_ids": [
+        "inspection-img-20-4",
+        "inspection-img-20-5",
+        "inspection-img-20-6",
+        "inspection-img-20-7",
+        "inspection-img-22-7",
+        "inspection-img-23-2",
+        "inspection-img-23-3",
+        "inspection-img-23-4",
+        "inspection-img-23-5"
+      ],
+      "thermal_readings": null,
+      "confidence": 0.89,
+      "probable_cause_hint": "Not Available",
+      "supporting_refs": [
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            6
+          ],
+          "text_excerpt": "Master bedroom bathroom"
+        },
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            6
+          ],
+          "text_excerpt": "Master bedroom wall damness"
+        }
+      ]
+    },
+    {
+      "id": "inspection-pos-5",
+      "area": "External Wall",
+      "side": "positive",
+      "issue_type": "crack",
+      "description": "External wall crack and Duct Issue",
+      "source_file": "Sample Report.pdf",
+      "source_pages": [
+        6
+      ],
+      "evidence_image_ids": [],
+      "thermal_readings": null,
+      "confidence": 0.88,
+      "probable_cause_hint": "Likely related to cracking or water ingress through the exterior surface.",
+      "supporting_refs": [
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            6
+          ],
+          "text_excerpt": "External wall crack and Duct Issue"
+        }
+      ]
+    },
+    {
+      "id": "inspection-neg-6",
+      "area": "Parking Area",
+      "side": "negative",
+      "issue_type": "seepage",
+      "description": "Parking Area seepage",
+      "source_file": "Sample Report.pdf",
+      "source_pages": [
+        6
+      ],
+      "evidence_image_ids": [],
+      "thermal_readings": null,
+      "confidence": 0.9,
+      "probable_cause_hint": "Likely related to moisture ingress.",
+      "supporting_refs": [
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            6
+          ],
+          "text_excerpt": "Parking Area seepage"
+        }
+      ]
+    },
+    {
+      "id": "inspection-neg-7",
+      "area": "Common Bathroom",
+      "side": "negative",
+      "issue_type": "dampness",
+      "description": "Common Bathroom Ceiling Dampness",
+      "source_file": "Sample Report.pdf",
+      "source_pages": [
+        6
+      ],
+      "evidence_image_ids": [],
+      "thermal_readings": null,
+      "confidence": 0.9,
+      "probable_cause_hint": "Likely related to moisture ingress.",
+      "supporting_refs": [
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            6
+          ],
+          "text_excerpt": "Common Bathroom Ceiling Dampness"
+        }
+      ]
+    },
+    {
+      "id": "inspection-pos-7",
+      "area": "Flat No 203",
+      "side": "positive",
+      "issue_type": "observation",
+      "description": "Flat no 203 tile joint open and",
+      "source_file": "Sample Report.pdf",
+      "source_pages": [
+        6
+      ],
+      "evidence_image_ids": [],
+      "thermal_readings": null,
+      "confidence": 0.88,
+      "probable_cause_hint": "Likely related to open tile joints or waterproofing weakness.",
+      "supporting_refs": [
+        {
+          "source_file": "Sample Report.pdf",
+          "pages": [
+            6
+          ],
+          "text_excerpt": "Flat no 203 tile joint open and"
+        }
+      ]
+    }
+  ],
+  "thermal_observations": [
+    {
+      "id": "thermal-1",
+      "area": "Hall",
+      "side": "thermal",
+      "issue_type": "thermal anomaly",
+      "description": "Thermal scan recorded hotspot Not Available C and cold spot Not Available C.",
+      "source_file": "Thermal Images.pdf",
+      "source_pages": [
+        1,
+        9,
+        17,
+        25
+      ],
+      "evidence_image_ids": [
+        "thermal-img-1-1",
+        "thermal-img-1-2",
+        "thermal-img-9-1",
+        "thermal-img-9-2",
+        "thermal-img-17-1",
+        "thermal-img-17-2",
+        "thermal-img-25-1",
+        "thermal-img-25-2"
+      ],
+      "thermal_readings": {
+        "hotspot_c": null,
+        "coldspot_c": null,
+        "captured_date": null,
+        "image_name": null
+      },
+      "confidence": 0.45,
+      "probable_cause_hint": "Temperature variation may support moisture-related investigation.",
+      "supporting_refs": [
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            1
+          ],
+          "text_excerpt": "\u00002\u00008\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00003\u0000.\u00004\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00008\u0000.\u00008\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00003\u0000.\u00004\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            9
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00008\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00008\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            17
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            25
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00009\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00009\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        }
+      ]
+    },
+    {
+      "id": "thermal-2",
+      "area": "Common Bathroom",
+      "side": "thermal",
+      "issue_type": "thermal anomaly",
+      "description": "Thermal scan recorded hotspot Not Available C and cold spot Not Available C.",
+      "source_file": "Thermal Images.pdf",
+      "source_pages": [
+        2,
+        10,
+        18,
+        26
+      ],
+      "evidence_image_ids": [
+        "thermal-img-2-1",
+        "thermal-img-2-2",
+        "thermal-img-10-1",
+        "thermal-img-10-2",
+        "thermal-img-18-1",
+        "thermal-img-18-2",
+        "thermal-img-26-1",
+        "thermal-img-26-2"
+      ],
+      "thermal_readings": {
+        "hotspot_c": null,
+        "coldspot_c": null,
+        "captured_date": null,
+        "image_name": null
+      },
+      "confidence": 0.45,
+      "probable_cause_hint": "Temperature variation may support moisture-related investigation.",
+      "supporting_refs": [
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            2
+          ],
+          "text_excerpt": "\u00002\u00007\u0000.\u00004\u0000 \u0000°\u0000C \u00002\u00002\u0000.\u00004\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000.\u00004\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000.\u00004\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            10
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00009\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00009\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            18
+          ],
+          "text_excerpt": "\u00002\u00007\u0000 \u0000°\u0000C \u00002\u00002\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000 \u0000:\u0000 \u0000R\u0000B\u00000\u00002\u00003\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            26
+          ],
+          "text_excerpt": "\u00002\u00006\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00009\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00009\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        }
+      ]
+    },
+    {
+      "id": "thermal-3",
+      "area": "Bedroom",
+      "side": "thermal",
+      "issue_type": "thermal anomaly",
+      "description": "Thermal scan recorded hotspot Not Available C and cold spot Not Available C.",
+      "source_file": "Thermal Images.pdf",
+      "source_pages": [
+        3,
+        11,
+        19,
+        27
+      ],
+      "evidence_image_ids": [
+        "thermal-img-3-1",
+        "thermal-img-3-2",
+        "thermal-img-11-1",
+        "thermal-img-11-2",
+        "thermal-img-19-1",
+        "thermal-img-19-2",
+        "thermal-img-27-1",
+        "thermal-img-27-2"
+      ],
+      "thermal_readings": {
+        "hotspot_c": null,
+        "coldspot_c": null,
+        "captured_date": null,
+        "image_name": null
+      },
+      "confidence": 0.45,
+      "probable_cause_hint": "Temperature variation may support moisture-related investigation.",
+      "supporting_refs": [
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            3
+          ],
+          "text_excerpt": "\u00002\u00007\u0000 \u0000°\u0000C \u00002\u00002\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000 \u0000:\u0000 \u0000R\u0000B\u00000\u00002\u00003\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            11
+          ],
+          "text_excerpt": "\u00002\u00006\u0000 \u0000°\u0000C \u00002\u00001\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000 \u0000:\u0000 \u0000R\u0000B\u00000\u00002\u00003\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            19
+          ],
+          "text_excerpt": "\u00002\u00006\u0000.\u00007\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00007\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00007\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00007\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            27
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        }
+      ]
+    },
+    {
+      "id": "thermal-4",
+      "area": "Bathroom",
+      "side": "thermal",
+      "issue_type": "thermal anomaly",
+      "description": "Thermal scan recorded hotspot Not Available C and cold spot Not Available C.",
+      "source_file": "Thermal Images.pdf",
+      "source_pages": [
+        4,
+        12,
+        20,
+        28
+      ],
+      "evidence_image_ids": [
+        "thermal-img-4-1",
+        "thermal-img-4-2",
+        "thermal-img-12-1",
+        "thermal-img-12-2",
+        "thermal-img-20-1",
+        "thermal-img-20-2",
+        "thermal-img-28-1",
+        "thermal-img-28-2"
+      ],
+      "thermal_readings": {
+        "hotspot_c": null,
+        "coldspot_c": null,
+        "captured_date": null,
+        "image_name": null
+      },
+      "confidence": 0.45,
+      "probable_cause_hint": "Temperature variation may support moisture-related investigation.",
+      "supporting_refs": [
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            4
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00007\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00007\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00007\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00007\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            12
+          ],
+          "text_excerpt": "\u00002\u00006\u0000.\u00001\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00001\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00001\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00001\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            20
+          ],
+          "text_excerpt": "\u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            28
+          ],
+          "text_excerpt": "\u00002\u00006\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00009\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00009\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        }
+      ]
+    },
+    {
+      "id": "thermal-5",
+      "area": "Kitchen",
+      "side": "thermal",
+      "issue_type": "thermal anomaly",
+      "description": "Thermal scan recorded hotspot Not Available C and cold spot Not Available C.",
+      "source_file": "Thermal Images.pdf",
+      "source_pages": [
+        5,
+        13,
+        21,
+        29
+      ],
+      "evidence_image_ids": [
+        "thermal-img-5-1",
+        "thermal-img-5-2",
+        "thermal-img-13-1",
+        "thermal-img-13-2",
+        "thermal-img-21-1",
+        "thermal-img-21-2",
+        "thermal-img-29-1",
+        "thermal-img-29-2"
+      ],
+      "thermal_readings": {
+        "hotspot_c": null,
+        "coldspot_c": null,
+        "captured_date": null,
+        "image_name": null
+      },
+      "confidence": 0.45,
+      "probable_cause_hint": "Temperature variation may support moisture-related investigation.",
+      "supporting_refs": [
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            5
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00005\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00005\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            13
+          ],
+          "text_excerpt": "\u00002\u00006\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00003\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00003\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            21
+          ],
+          "text_excerpt": "\u00002\u00007\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00002\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000.\u00003\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000.\u00003\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            29
+          ],
+          "text_excerpt": "\u00002\u00006\u0000.\u00004\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00004\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00004\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00004\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        }
+      ]
+    },
+    {
+      "id": "thermal-6",
+      "area": "External Wall",
+      "side": "thermal",
+      "issue_type": "thermal anomaly",
+      "description": "Thermal scan recorded hotspot Not Available C and cold spot Not Available C.",
+      "source_file": "Thermal Images.pdf",
+      "source_pages": [
+        6,
+        14,
+        22,
+        30
+      ],
+      "evidence_image_ids": [
+        "thermal-img-6-1",
+        "thermal-img-6-2",
+        "thermal-img-14-1",
+        "thermal-img-14-2",
+        "thermal-img-22-1",
+        "thermal-img-22-2"
+      ],
+      "thermal_readings": {
+        "hotspot_c": null,
+        "coldspot_c": null,
+        "captured_date": null,
+        "image_name": null
+      },
+      "confidence": 0.45,
+      "probable_cause_hint": "Temperature variation may support moisture-related investigation.",
+      "supporting_refs": [
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            6
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00008\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00008\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            14
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            22
+          ],
+          "text_excerpt": "\u00002\u00007\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00002\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000.\u00003\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000.\u00003\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            30
+          ],
+          "text_excerpt": "\u00002\u00007\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00002\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000.\u00008\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000.\u00008\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        }
+      ]
+    },
+    {
+      "id": "thermal-7",
+      "area": "Parking Area",
+      "side": "thermal",
+      "issue_type": "thermal anomaly",
+      "description": "Thermal scan recorded hotspot Not Available C and cold spot Not Available C.",
+      "source_file": "Thermal Images.pdf",
+      "source_pages": [
+        7,
+        15,
+        23
+      ],
+      "evidence_image_ids": [
+        "thermal-img-7-1",
+        "thermal-img-7-2",
+        "thermal-img-15-1",
+        "thermal-img-15-2",
+        "thermal-img-23-1",
+        "thermal-img-23-2"
+      ],
+      "thermal_readings": {
+        "hotspot_c": null,
+        "coldspot_c": null,
+        "captured_date": null,
+        "image_name": null
+      },
+      "confidence": 0.45,
+      "probable_cause_hint": "Temperature variation may support moisture-related investigation.",
+      "supporting_refs": [
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            7
+          ],
+          "text_excerpt": "\u00002\u00006\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00002\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00002\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            15
+          ],
+          "text_excerpt": "\u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            23
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00002\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00002\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        }
+      ]
+    },
+    {
+      "id": "thermal-8",
+      "area": "Flat No 203",
+      "side": "thermal",
+      "issue_type": "thermal anomaly",
+      "description": "Thermal scan recorded hotspot Not Available C and cold spot Not Available C.",
+      "source_file": "Thermal Images.pdf",
+      "source_pages": [
+        8,
+        16,
+        24
+      ],
+      "evidence_image_ids": [
+        "thermal-img-8-1",
+        "thermal-img-8-2",
+        "thermal-img-16-1",
+        "thermal-img-16-2",
+        "thermal-img-24-1",
+        "thermal-img-24-2"
+      ],
+      "thermal_readings": {
+        "hotspot_c": null,
+        "coldspot_c": null,
+        "captured_date": null,
+        "image_name": null
+      },
+      "confidence": 0.45,
+      "probable_cause_hint": "Temperature variation may support moisture-related investigation.",
+      "supporting_refs": [
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            8
+          ],
+          "text_excerpt": "\u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            16
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00002\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00002\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        },
+        {
+          "source_file": "Thermal Images.pdf",
+          "pages": [
+            24
+          ],
+          "text_excerpt": "\u00002\u00005\u0000.\u00001\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00001\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00001\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00001\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "inspection-img-11-1",
+      "source_file": "Sample Report.pdf",
+      "page": 11,
+      "path": "output\\images\\inspection-p11-1.png",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 11",
+      "linked_observation_ids": [
+        "inspection-neg-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 1
+      }
+    },
+    {
+      "id": "inspection-img-11-2",
+      "source_file": "Sample Report.pdf",
+      "page": 11,
+      "path": "output\\images\\inspection-p11-2.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 11",
+      "linked_observation_ids": [
+        "inspection-neg-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 2
+      }
+    },
+    {
+      "id": "inspection-img-11-3",
+      "source_file": "Sample Report.pdf",
+      "page": 11,
+      "path": "output\\images\\inspection-p11-3.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 11",
+      "linked_observation_ids": [
+        "inspection-neg-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 3
+      }
+    },
+    {
+      "id": "inspection-img-11-4",
+      "source_file": "Sample Report.pdf",
+      "page": 11,
+      "path": "output\\images\\inspection-p11-4.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 11",
+      "linked_observation_ids": [
+        "inspection-neg-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 4
+      }
+    },
+    {
+      "id": "inspection-img-11-5",
+      "source_file": "Sample Report.pdf",
+      "page": 11,
+      "path": "output\\images\\inspection-p11-5.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 11",
+      "linked_observation_ids": [
+        "inspection-neg-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 5
+      }
+    },
+    {
+      "id": "inspection-img-11-6",
+      "source_file": "Sample Report.pdf",
+      "page": 11,
+      "path": "output\\images\\inspection-p11-6.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 11",
+      "linked_observation_ids": [
+        "inspection-neg-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 6
+      }
+    },
+    {
+      "id": "inspection-img-11-7",
+      "source_file": "Sample Report.pdf",
+      "page": 11,
+      "path": "output\\images\\inspection-p11-7.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 11",
+      "linked_observation_ids": [
+        "inspection-neg-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 7
+      }
+    },
+    {
+      "id": "inspection-img-12-2",
+      "source_file": "Sample Report.pdf",
+      "page": 12,
+      "path": "output\\images\\inspection-p12-2.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 12",
+      "linked_observation_ids": [
+        "inspection-pos-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 8
+      }
+    },
+    {
+      "id": "inspection-img-12-3",
+      "source_file": "Sample Report.pdf",
+      "page": 12,
+      "path": "output\\images\\inspection-p12-3.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 12",
+      "linked_observation_ids": [
+        "inspection-pos-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 9
+      }
+    },
+    {
+      "id": "inspection-img-12-4",
+      "source_file": "Sample Report.pdf",
+      "page": 12,
+      "path": "output\\images\\inspection-p12-4.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 12",
+      "linked_observation_ids": [
+        "inspection-pos-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 10
+      }
+    },
+    {
+      "id": "inspection-img-12-5",
+      "source_file": "Sample Report.pdf",
+      "page": 12,
+      "path": "output\\images\\inspection-p12-5.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 12",
+      "linked_observation_ids": [
+        "inspection-pos-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 11
+      }
+    },
+    {
+      "id": "inspection-img-12-6",
+      "source_file": "Sample Report.pdf",
+      "page": 12,
+      "path": "output\\images\\inspection-p12-6.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 12",
+      "linked_observation_ids": [],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 12
+      }
+    },
+    {
+      "id": "inspection-img-12-7",
+      "source_file": "Sample Report.pdf",
+      "page": 12,
+      "path": "output\\images\\inspection-p12-7.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 12",
+      "linked_observation_ids": [],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 13
+      }
+    },
+    {
+      "id": "inspection-img-13-2",
+      "source_file": "Sample Report.pdf",
+      "page": 13,
+      "path": "output\\images\\inspection-p13-2.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 13",
+      "linked_observation_ids": [],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 14
+      }
+    },
+    {
+      "id": "inspection-img-13-3",
+      "source_file": "Sample Report.pdf",
+      "page": 13,
+      "path": "output\\images\\inspection-p13-3.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 13",
+      "linked_observation_ids": [
+        "inspection-pos-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 15
+      }
+    },
+    {
+      "id": "inspection-img-13-4",
+      "source_file": "Sample Report.pdf",
+      "page": 13,
+      "path": "output\\images\\inspection-p13-4.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 13",
+      "linked_observation_ids": [
+        "inspection-pos-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 16
+      }
+    },
+    {
+      "id": "inspection-img-13-8",
+      "source_file": "Sample Report.pdf",
+      "page": 13,
+      "path": "output\\images\\inspection-p13-8.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 13",
+      "linked_observation_ids": [
+        "inspection-pos-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 17
+      }
+    },
+    {
+      "id": "inspection-img-14-2",
+      "source_file": "Sample Report.pdf",
+      "page": 14,
+      "path": "output\\images\\inspection-p14-2.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 14",
+      "linked_observation_ids": [
+        "inspection-pos-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 18
+      }
+    },
+    {
+      "id": "inspection-img-14-3",
+      "source_file": "Sample Report.pdf",
+      "page": 14,
+      "path": "output\\images\\inspection-p14-3.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 14",
+      "linked_observation_ids": [
+        "inspection-pos-1"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 19
+      }
+    },
+    {
+      "id": "inspection-img-14-4",
+      "source_file": "Sample Report.pdf",
+      "page": 14,
+      "path": "output\\images\\inspection-p14-4.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 14",
+      "linked_observation_ids": [
+        "inspection-neg-2"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 20
+      }
+    },
+    {
+      "id": "inspection-img-14-5",
+      "source_file": "Sample Report.pdf",
+      "page": 14,
+      "path": "output\\images\\inspection-p14-5.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 14",
+      "linked_observation_ids": [
+        "inspection-neg-2"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 21
+      }
+    },
+    {
+      "id": "inspection-img-15-2",
+      "source_file": "Sample Report.pdf",
+      "page": 15,
+      "path": "output\\images\\inspection-p15-2.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 15",
+      "linked_observation_ids": [
+        "inspection-neg-2"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 22
+      }
+    },
+    {
+      "id": "inspection-img-15-3",
+      "source_file": "Sample Report.pdf",
+      "page": 15,
+      "path": "output\\images\\inspection-p15-3.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 15",
+      "linked_observation_ids": [
+        "inspection-neg-2"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 23
+      }
+    },
+    {
+      "id": "inspection-img-15-6",
+      "source_file": "Sample Report.pdf",
+      "page": 15,
+      "path": "output\\images\\inspection-p15-6.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 15",
+      "linked_observation_ids": [
+        "inspection-neg-2"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 24
+      }
+    },
+    {
+      "id": "inspection-img-15-7",
+      "source_file": "Sample Report.pdf",
+      "page": 15,
+      "path": "output\\images\\inspection-p15-7.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 15",
+      "linked_observation_ids": [
+        "inspection-neg-2"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 25
+      }
+    },
+    {
+      "id": "inspection-img-18-3",
+      "source_file": "Sample Report.pdf",
+      "page": 18,
+      "path": "output\\images\\inspection-p18-3.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 18",
+      "linked_observation_ids": [
+        "inspection-pos-3"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 26
+      }
+    },
+    {
+      "id": "inspection-img-19-3",
+      "source_file": "Sample Report.pdf",
+      "page": 19,
+      "path": "output\\images\\inspection-p19-3.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 19",
+      "linked_observation_ids": [
+        "inspection-pos-3"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 27
+      }
+    },
+    {
+      "id": "inspection-img-19-5",
+      "source_file": "Sample Report.pdf",
+      "page": 19,
+      "path": "output\\images\\inspection-p19-5.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 19",
+      "linked_observation_ids": [
+        "inspection-pos-3"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 28
+      }
+    },
+    {
+      "id": "inspection-img-19-6",
+      "source_file": "Sample Report.pdf",
+      "page": 19,
+      "path": "output\\images\\inspection-p19-6.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 19",
+      "linked_observation_ids": [
+        "inspection-pos-3"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 29
+      }
+    },
+    {
+      "id": "inspection-img-19-7",
+      "source_file": "Sample Report.pdf",
+      "page": 19,
+      "path": "output\\images\\inspection-p19-7.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 19",
+      "linked_observation_ids": [
+        "inspection-pos-3"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 30
+      }
+    },
+    {
+      "id": "inspection-img-20-2",
+      "source_file": "Sample Report.pdf",
+      "page": 20,
+      "path": "output\\images\\inspection-p20-2.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 20",
+      "linked_observation_ids": [
+        "inspection-neg-4"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 31
+      }
+    },
+    {
+      "id": "inspection-img-20-3",
+      "source_file": "Sample Report.pdf",
+      "page": 20,
+      "path": "output\\images\\inspection-p20-3.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 20",
+      "linked_observation_ids": [
+        "inspection-neg-4"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 32
+      }
+    },
+    {
+      "id": "inspection-img-20-4",
+      "source_file": "Sample Report.pdf",
+      "page": 20,
+      "path": "output\\images\\inspection-p20-4.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 20",
+      "linked_observation_ids": [
+        "inspection-pos-4"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 33
+      }
+    },
+    {
+      "id": "inspection-img-20-5",
+      "source_file": "Sample Report.pdf",
+      "page": 20,
+      "path": "output\\images\\inspection-p20-5.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 20",
+      "linked_observation_ids": [
+        "inspection-pos-4"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 34
+      }
+    },
+    {
+      "id": "inspection-img-20-6",
+      "source_file": "Sample Report.pdf",
+      "page": 20,
+      "path": "output\\images\\inspection-p20-6.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 20",
+      "linked_observation_ids": [
+        "inspection-pos-4"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 35
+      }
+    },
+    {
+      "id": "inspection-img-20-7",
+      "source_file": "Sample Report.pdf",
+      "page": 20,
+      "path": "output\\images\\inspection-p20-7.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 20",
+      "linked_observation_ids": [
+        "inspection-pos-4"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 36
+      }
+    },
+    {
+      "id": "inspection-img-22-7",
+      "source_file": "Sample Report.pdf",
+      "page": 22,
+      "path": "output\\images\\inspection-p22-7.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 22",
+      "linked_observation_ids": [
+        "inspection-pos-4"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 37
+      }
+    },
+    {
+      "id": "inspection-img-23-2",
+      "source_file": "Sample Report.pdf",
+      "page": 23,
+      "path": "output\\images\\inspection-p23-2.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 23",
+      "linked_observation_ids": [
+        "inspection-pos-4"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 38
+      }
+    },
+    {
+      "id": "inspection-img-23-3",
+      "source_file": "Sample Report.pdf",
+      "page": 23,
+      "path": "output\\images\\inspection-p23-3.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 23",
+      "linked_observation_ids": [
+        "inspection-pos-4"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 39
+      }
+    },
+    {
+      "id": "inspection-img-23-4",
+      "source_file": "Sample Report.pdf",
+      "page": 23,
+      "path": "output\\images\\inspection-p23-4.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 23",
+      "linked_observation_ids": [
+        "inspection-pos-4"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 40
+      }
+    },
+    {
+      "id": "inspection-img-23-5",
+      "source_file": "Sample Report.pdf",
+      "page": 23,
+      "path": "output\\images\\inspection-p23-5.jpg",
+      "kind": "inspection",
+      "caption": "Inspection evidence from page 23",
+      "linked_observation_ids": [
+        "inspection-pos-4"
+      ],
+      "placement_confidence": 0.85,
+      "metadata": {
+        "photo_number": 41
+      }
+    },
+    {
+      "id": "thermal-img-1-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 1,
+      "path": "output\\images\\thermal\\thermal-p1-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 1, image 1",
+      "linked_observation_ids": [
+        "thermal-1"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im25.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-1-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 1,
+      "path": "output\\images\\thermal\\thermal-p1-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 1, image 2",
+      "linked_observation_ids": [
+        "thermal-1"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im26.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-2-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 2,
+      "path": "output\\images\\thermal\\thermal-p2-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 2, image 1",
+      "linked_observation_ids": [
+        "thermal-2"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im35.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-2-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 2,
+      "path": "output\\images\\thermal\\thermal-p2-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 2, image 2",
+      "linked_observation_ids": [
+        "thermal-2"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im36.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-3-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 3,
+      "path": "output\\images\\thermal\\thermal-p3-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 3, image 1",
+      "linked_observation_ids": [
+        "thermal-3"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im45.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-3-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 3,
+      "path": "output\\images\\thermal\\thermal-p3-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 3, image 2",
+      "linked_observation_ids": [
+        "thermal-3"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im46.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-4-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 4,
+      "path": "output\\images\\thermal\\thermal-p4-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 4, image 1",
+      "linked_observation_ids": [
+        "thermal-4"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im55.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-4-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 4,
+      "path": "output\\images\\thermal\\thermal-p4-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 4, image 2",
+      "linked_observation_ids": [
+        "thermal-4"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im56.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-5-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 5,
+      "path": "output\\images\\thermal\\thermal-p5-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 5, image 1",
+      "linked_observation_ids": [
+        "thermal-5"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im65.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-5-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 5,
+      "path": "output\\images\\thermal\\thermal-p5-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 5, image 2",
+      "linked_observation_ids": [
+        "thermal-5"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im66.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-6-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 6,
+      "path": "output\\images\\thermal\\thermal-p6-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 6, image 1",
+      "linked_observation_ids": [
+        "thermal-6"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im75.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-6-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 6,
+      "path": "output\\images\\thermal\\thermal-p6-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 6, image 2",
+      "linked_observation_ids": [
+        "thermal-6"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im76.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-7-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 7,
+      "path": "output\\images\\thermal\\thermal-p7-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 7, image 1",
+      "linked_observation_ids": [
+        "thermal-7"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im85.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-7-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 7,
+      "path": "output\\images\\thermal\\thermal-p7-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 7, image 2",
+      "linked_observation_ids": [
+        "thermal-7"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im86.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-8-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 8,
+      "path": "output\\images\\thermal\\thermal-p8-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 8, image 1",
+      "linked_observation_ids": [
+        "thermal-8"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im95.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-8-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 8,
+      "path": "output\\images\\thermal\\thermal-p8-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 8, image 2",
+      "linked_observation_ids": [
+        "thermal-8"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im96.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-9-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 9,
+      "path": "output\\images\\thermal\\thermal-p9-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 9, image 1",
+      "linked_observation_ids": [
+        "thermal-1"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im105.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-9-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 9,
+      "path": "output\\images\\thermal\\thermal-p9-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 9, image 2",
+      "linked_observation_ids": [
+        "thermal-1"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im106.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-10-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 10,
+      "path": "output\\images\\thermal\\thermal-p10-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 10, image 1",
+      "linked_observation_ids": [
+        "thermal-2"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im115.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-10-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 10,
+      "path": "output\\images\\thermal\\thermal-p10-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 10, image 2",
+      "linked_observation_ids": [
+        "thermal-2"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im116.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-11-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 11,
+      "path": "output\\images\\thermal\\thermal-p11-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 11, image 1",
+      "linked_observation_ids": [
+        "thermal-3"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im125.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-11-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 11,
+      "path": "output\\images\\thermal\\thermal-p11-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 11, image 2",
+      "linked_observation_ids": [
+        "thermal-3"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im126.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-12-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 12,
+      "path": "output\\images\\thermal\\thermal-p12-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 12, image 1",
+      "linked_observation_ids": [
+        "thermal-4"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im135.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-12-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 12,
+      "path": "output\\images\\thermal\\thermal-p12-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 12, image 2",
+      "linked_observation_ids": [
+        "thermal-4"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im136.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-13-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 13,
+      "path": "output\\images\\thermal\\thermal-p13-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 13, image 1",
+      "linked_observation_ids": [
+        "thermal-5"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im145.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-13-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 13,
+      "path": "output\\images\\thermal\\thermal-p13-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 13, image 2",
+      "linked_observation_ids": [
+        "thermal-5"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im146.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-14-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 14,
+      "path": "output\\images\\thermal\\thermal-p14-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 14, image 1",
+      "linked_observation_ids": [
+        "thermal-6"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im155.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-14-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 14,
+      "path": "output\\images\\thermal\\thermal-p14-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 14, image 2",
+      "linked_observation_ids": [
+        "thermal-6"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im156.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-15-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 15,
+      "path": "output\\images\\thermal\\thermal-p15-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 15, image 1",
+      "linked_observation_ids": [
+        "thermal-7"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im165.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-15-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 15,
+      "path": "output\\images\\thermal\\thermal-p15-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 15, image 2",
+      "linked_observation_ids": [
+        "thermal-7"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im166.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-16-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 16,
+      "path": "output\\images\\thermal\\thermal-p16-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 16, image 1",
+      "linked_observation_ids": [
+        "thermal-8"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im175.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-16-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 16,
+      "path": "output\\images\\thermal\\thermal-p16-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 16, image 2",
+      "linked_observation_ids": [
+        "thermal-8"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im176.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-17-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 17,
+      "path": "output\\images\\thermal\\thermal-p17-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 17, image 1",
+      "linked_observation_ids": [
+        "thermal-1"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im185.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-17-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 17,
+      "path": "output\\images\\thermal\\thermal-p17-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 17, image 2",
+      "linked_observation_ids": [
+        "thermal-1"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im186.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-18-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 18,
+      "path": "output\\images\\thermal\\thermal-p18-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 18, image 1",
+      "linked_observation_ids": [
+        "thermal-2"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im195.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-18-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 18,
+      "path": "output\\images\\thermal\\thermal-p18-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 18, image 2",
+      "linked_observation_ids": [
+        "thermal-2"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im196.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-19-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 19,
+      "path": "output\\images\\thermal\\thermal-p19-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 19, image 1",
+      "linked_observation_ids": [
+        "thermal-3"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im205.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-19-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 19,
+      "path": "output\\images\\thermal\\thermal-p19-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 19, image 2",
+      "linked_observation_ids": [
+        "thermal-3"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im206.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-20-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 20,
+      "path": "output\\images\\thermal\\thermal-p20-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 20, image 1",
+      "linked_observation_ids": [
+        "thermal-4"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im215.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-20-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 20,
+      "path": "output\\images\\thermal\\thermal-p20-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 20, image 2",
+      "linked_observation_ids": [
+        "thermal-4"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im216.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-21-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 21,
+      "path": "output\\images\\thermal\\thermal-p21-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 21, image 1",
+      "linked_observation_ids": [
+        "thermal-5"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im225.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-21-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 21,
+      "path": "output\\images\\thermal\\thermal-p21-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 21, image 2",
+      "linked_observation_ids": [
+        "thermal-5"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im226.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-22-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 22,
+      "path": "output\\images\\thermal\\thermal-p22-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 22, image 1",
+      "linked_observation_ids": [
+        "thermal-6"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im245.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-22-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 22,
+      "path": "output\\images\\thermal\\thermal-p22-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 22, image 2",
+      "linked_observation_ids": [
+        "thermal-6"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im246.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-23-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 23,
+      "path": "output\\images\\thermal\\thermal-p23-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 23, image 1",
+      "linked_observation_ids": [
+        "thermal-7"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im255.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-23-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 23,
+      "path": "output\\images\\thermal\\thermal-p23-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 23, image 2",
+      "linked_observation_ids": [
+        "thermal-7"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im256.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-24-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 24,
+      "path": "output\\images\\thermal\\thermal-p24-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 24, image 1",
+      "linked_observation_ids": [
+        "thermal-8"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im265.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-24-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 24,
+      "path": "output\\images\\thermal\\thermal-p24-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 24, image 2",
+      "linked_observation_ids": [
+        "thermal-8"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im266.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-25-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 25,
+      "path": "output\\images\\thermal\\thermal-p25-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 25, image 1",
+      "linked_observation_ids": [
+        "thermal-1"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im275.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-25-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 25,
+      "path": "output\\images\\thermal\\thermal-p25-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 25, image 2",
+      "linked_observation_ids": [
+        "thermal-1"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im276.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-26-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 26,
+      "path": "output\\images\\thermal\\thermal-p26-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 26, image 1",
+      "linked_observation_ids": [
+        "thermal-2"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im285.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-26-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 26,
+      "path": "output\\images\\thermal\\thermal-p26-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 26, image 2",
+      "linked_observation_ids": [
+        "thermal-2"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im286.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-27-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 27,
+      "path": "output\\images\\thermal\\thermal-p27-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 27, image 1",
+      "linked_observation_ids": [
+        "thermal-3"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im295.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-27-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 27,
+      "path": "output\\images\\thermal\\thermal-p27-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 27, image 2",
+      "linked_observation_ids": [
+        "thermal-3"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im296.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-28-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 28,
+      "path": "output\\images\\thermal\\thermal-p28-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 28, image 1",
+      "linked_observation_ids": [
+        "thermal-4"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im305.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-28-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 28,
+      "path": "output\\images\\thermal\\thermal-p28-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 28, image 2",
+      "linked_observation_ids": [
+        "thermal-4"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im306.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    },
+    {
+      "id": "thermal-img-29-1",
+      "source_file": "Thermal Images.pdf",
+      "page": 29,
+      "path": "output\\images\\thermal\\thermal-p29-1.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 29, image 1",
+      "linked_observation_ids": [
+        "thermal-5"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im315.jpg",
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "id": "thermal-img-29-2",
+      "source_file": "Thermal Images.pdf",
+      "page": 29,
+      "path": "output\\images\\thermal\\thermal-p29-2.jpg",
+      "kind": "thermal",
+      "caption": "Thermal extracted image page 29, image 2",
+      "linked_observation_ids": [
+        "thermal-5"
+      ],
+      "placement_confidence": 0.95,
+      "metadata": {
+        "embedded_name": "Im316.jpg",
+        "width": 1080,
+        "height": 812
+      }
+    }
+  ],
+  "conflicts": [],
+  "missing_information": [
+    {
+      "field": "customer_name",
+      "reason": "Not clearly available in the inspection document.",
+      "source_checked": [
+        "Sample Report.pdf"
+      ]
+    },
+    {
+      "field": "address",
+      "reason": "Not clearly available in the inspection document.",
+      "source_checked": [
+        "Sample Report.pdf"
+      ]
+    }
+  ],
+  "source_spans": [
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        3
+      ],
+      "text_excerpt": "Hall Skirting level Dampness"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        3
+      ],
+      "text_excerpt": "Common Bathroom tile hollowness"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        4
+      ],
+      "text_excerpt": "Bedroom Skirting level Dampness"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        4
+      ],
+      "text_excerpt": "Common Bathroom tile hollowness"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        5
+      ],
+      "text_excerpt": "Master bedroom Skirting level Dampness"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        5
+      ],
+      "text_excerpt": "MB Bathroom tile hollowness"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        6
+      ],
+      "text_excerpt": "Kitchen Skirting level Dampness"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        6
+      ],
+      "text_excerpt": "Master bedroom bathroom"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        6
+      ],
+      "text_excerpt": "Master bedroom wall damness"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        6
+      ],
+      "text_excerpt": "External wall crack and Duct Issue"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        6
+      ],
+      "text_excerpt": "Parking Area seepage"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        6
+      ],
+      "text_excerpt": "Common Bathroom tile hollowness and plumbing issue"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        6
+      ],
+      "text_excerpt": "Common Bathroom Ceiling Dampness"
+    },
+    {
+      "source_file": "Sample Report.pdf",
+      "pages": [
+        6
+      ],
+      "text_excerpt": "Flat no 203 tile joint open and"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        1
+      ],
+      "text_excerpt": "\u00002\u00008\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00003\u0000.\u00004\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00008\u0000.\u00008\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00003\u0000.\u00004\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        2
+      ],
+      "text_excerpt": "\u00002\u00007\u0000.\u00004\u0000 \u0000°\u0000C \u00002\u00002\u0000.\u00004\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000.\u00004\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000.\u00004\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        3
+      ],
+      "text_excerpt": "\u00002\u00007\u0000 \u0000°\u0000C \u00002\u00002\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000 \u0000:\u0000 \u0000R\u0000B\u00000\u00002\u00003\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        4
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00007\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00007\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00007\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00007\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        5
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00005\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00005\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        6
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00008\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00008\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        7
+      ],
+      "text_excerpt": "\u00002\u00006\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00002\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00002\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        8
+      ],
+      "text_excerpt": "\u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        9
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00008\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00008\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        10
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00009\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00009\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        11
+      ],
+      "text_excerpt": "\u00002\u00006\u0000 \u0000°\u0000C \u00002\u00001\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000 \u0000:\u0000 \u0000R\u0000B\u00000\u00002\u00003\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        12
+      ],
+      "text_excerpt": "\u00002\u00006\u0000.\u00001\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00001\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00001\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00001\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        13
+      ],
+      "text_excerpt": "\u00002\u00006\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00003\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00003\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        14
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        15
+      ],
+      "text_excerpt": "\u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        16
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00002\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00002\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        17
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        18
+      ],
+      "text_excerpt": "\u00002\u00007\u0000 \u0000°\u0000C \u00002\u00002\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000 \u0000:\u0000 \u0000R\u0000B\u00000\u00002\u00003\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        19
+      ],
+      "text_excerpt": "\u00002\u00006\u0000.\u00007\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00007\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00007\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00007\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        20
+      ],
+      "text_excerpt": "\u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00005\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00005\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        21
+      ],
+      "text_excerpt": "\u00002\u00007\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00002\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000.\u00003\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000.\u00003\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        22
+      ],
+      "text_excerpt": "\u00002\u00007\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00002\u0000.\u00003\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000.\u00003\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000.\u00003\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        23
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00002\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00002\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00002\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        24
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00001\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00001\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00001\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00001\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        25
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00009\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00009\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        26
+      ],
+      "text_excerpt": "\u00002\u00006\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00009\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00009\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        27
+      ],
+      "text_excerpt": "\u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00005\u0000.\u00006\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00000\u0000.\u00006\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        28
+      ],
+      "text_excerpt": "\u00002\u00006\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00009\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00009\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00009\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        29
+      ],
+      "text_excerpt": "\u00002\u00006\u0000.\u00004\u0000 \u0000°\u0000C \u00002\u00001\u0000.\u00004\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00006\u0000.\u00004\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00001\u0000.\u00004\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    },
+    {
+      "source_file": "Thermal Images.pdf",
+      "pages": [
+        30
+      ],
+      "text_excerpt": "\u00002\u00007\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00002\u0000.\u00008\u0000 \u0000°\u0000C \u00002\u00007\u0000/\u00000\u00009\u0000/\u00002\u00002 \u0000H\u0000o\u0000t\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00007\u0000.\u00008\u0000 \u0000°\u0000C \u0000C\u0000o\u0000l\u0000d\u0000s\u0000p\u0000o\u0000t\u0000 \u0000:\u0000 \u00002\u00002\u0000.\u00008\u0000 \u0000°\u0000C \u0000E\u0000m\u0000i\u0000s\u0000s\u0000i\u0000v\u0000i\u0000t\u0000y\u0000 \u0000:\u0000 \u00000\u0000.\u00009\u00004 \u0000R\u0000e\u0000f\u0000l\u0000e\u0000c\u0000t\u0000e\u0000d\u0000 \u0000t\u0000e\u0000m\u0000p\u0000e\u0000r\u0000a\u0000t\u0000u\u0000r\u0000e\u0000 \u0000:\u0000 \u00002\u00003\u0000 \u0000°\u0000C \u0000T\u0000h\u0000e\u0000r\u0000m\u0000a\u0000l\u0000 \u0000i\u0000m\u0000a\u0000g\u0000e\u0000"
+    }
+  ],
+  "debug": {
+    "inspection_page_count": 23,
+    "thermal_page_count": 30
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "config": {
+    "inspection_pdf": "Sample Report.pdf",
+    "thermal_pdf": "Thermal Images.pdf",
+    "output_dir": "output",
+    "model_name": "gemini-1.5-flash",
+    "debug": true,
+    "image_extraction_mode": "auto"
+  },
+  "observation_count": 18,
+  "image_count": 99,
+  "warnings": []
+}
